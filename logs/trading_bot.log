@@ -1,0 +1,57 @@
+2025-09-20 11:14:24,374 - ImageDataProvider - INFO - initialize:30 - Image Data Provider initialized
+2025-09-20 11:14:24,375 - MultiTimeframeAnalyzer - INFO - initialize:31 - Multi-Timeframe Analyzer initialized
+2025-09-20 11:14:24,375 - AdvancedRiskManager - INFO - initialize:20 - Risk Manager initialized
+2025-09-20 11:14:24,376 - PositionManager - INFO - initialize:16 - Position Manager initialized
+2025-09-20 11:14:24,376 - PortfolioManager - INFO - initialize:23 - Portfolio Manager initialized
+2025-09-20 11:14:24,376 - PortfolioManager - INFO - load_portfolio_data:427 - No existing portfolio data found, starting fresh
+2025-09-20 11:14:24,377 - TradeExecutor - INFO - initialize:18 - Trade Executor initialized
+2025-09-20 11:14:24,377 - ImageDataProvider - INFO - stop:43 - Image Data Provider stopped
+2025-09-20 11:14:24,377 - MultiTimeframeAnalyzer - INFO - stop:44 - Multi-Timeframe Analyzer stopped
+2025-09-20 11:14:24,378 - AdvancedRiskManager - INFO - stop:29 - Risk Manager stopped
+2025-09-20 11:14:24,378 - PositionManager - INFO - stop:25 - Position Manager stopped
+2025-09-20 11:14:24,380 - PortfolioManager - INFO - stop:33 - Portfolio Manager stopped
+2025-09-20 11:14:24,380 - TradeExecutor - INFO - stop:27 - Trade Executor stopped
+2025-09-20 11:14:24,380 - PredictionEngine - ERROR - _save_models:515 - Error saving models: 'MachineLearningSettings' object has no attribute 'models_storage_path'
+2025-09-20 11:14:24,380 - PredictionEngine - INFO - stop:230 - Prediction Engine stopped
+2025-09-20 11:15:16,758 - ImageDataProvider - INFO - initialize:30 - Image Data Provider initialized
+2025-09-20 11:15:16,759 - MultiTimeframeAnalyzer - INFO - initialize:31 - Multi-Timeframe Analyzer initialized
+2025-09-20 11:15:16,759 - AdvancedRiskManager - INFO - initialize:20 - Risk Manager initialized
+2025-09-20 11:15:16,759 - PositionManager - INFO - initialize:16 - Position Manager initialized
+2025-09-20 11:15:16,759 - PortfolioManager - INFO - initialize:23 - Portfolio Manager initialized
+2025-09-20 11:15:16,773 - PortfolioManager - INFO - load_portfolio_data:424 - Portfolio data loaded successfully
+2025-09-20 11:15:16,773 - TradeExecutor - INFO - initialize:18 - Trade Executor initialized
+2025-09-20 11:15:16,774 - PredictionEngine - INFO - _load_models:540 - Loaded 0 models
+2025-09-20 11:15:16,774 - PredictionEngine - INFO - initialize:220 - Prediction Engine initialized
+2025-09-20 11:15:16,774 - ImageDataProvider - INFO - stop:43 - Image Data Provider stopped
+2025-09-20 11:15:16,774 - MultiTimeframeAnalyzer - INFO - stop:44 - Multi-Timeframe Analyzer stopped
+2025-09-20 11:15:16,774 - AdvancedRiskManager - INFO - stop:29 - Risk Manager stopped
+2025-09-20 11:15:16,774 - PositionManager - INFO - stop:25 - Position Manager stopped
+2025-09-20 11:15:16,775 - PortfolioManager - INFO - stop:33 - Portfolio Manager stopped
+2025-09-20 11:15:16,775 - TradeExecutor - INFO - stop:27 - Trade Executor stopped
+2025-09-20 11:15:16,776 - PredictionEngine - INFO - _save_models:512 - Models saved successfully
+2025-09-20 11:15:16,776 - PredictionEngine - INFO - stop:230 - Prediction Engine stopped
+2025-09-20 13:20:33,031 - ImageDataProvider - INFO - initialize:30 - Image Data Provider initialized
+2025-09-20 13:20:33,032 - MultiTimeframeAnalyzer - INFO - initialize:31 - Multi-Timeframe Analyzer initialized
+2025-09-20 13:20:33,032 - AdvancedRiskManager - INFO - initialize:20 - Risk Manager initialized
+2025-09-20 13:20:33,033 - PositionManager - INFO - initialize:16 - Position Manager initialized
+2025-09-20 13:20:33,033 - PortfolioManager - INFO - initialize:23 - Portfolio Manager initialized
+2025-09-20 13:20:33,048 - PortfolioManager - INFO - load_portfolio_data:424 - Portfolio data loaded successfully
+2025-09-20 13:20:33,049 - TradeExecutor - INFO - initialize:18 - Trade Executor initialized
+2025-09-20 13:20:33,061 - PredictionEngine - INFO - _load_models:540 - Loaded 0 models
+2025-09-20 13:20:33,061 - PredictionEngine - INFO - initialize:220 - Prediction Engine initialized
+2025-09-20 13:20:47,146 - ImageDataProvider - INFO - stop:43 - Image Data Provider stopped
+2025-09-20 13:20:47,147 - MultiTimeframeAnalyzer - INFO - stop:44 - Multi-Timeframe Analyzer stopped
+2025-09-20 13:20:47,148 - AdvancedRiskManager - INFO - stop:29 - Risk Manager stopped
+2025-09-20 13:20:47,149 - PositionManager - INFO - stop:25 - Position Manager stopped
+2025-09-20 13:20:47,152 - PortfolioManager - INFO - stop:33 - Portfolio Manager stopped
+2025-09-20 13:20:47,152 - TradeExecutor - INFO - stop:27 - Trade Executor stopped
+2025-09-20 13:20:47,155 - PredictionEngine - INFO - _save_models:512 - Models saved successfully
+2025-09-20 13:20:47,156 - PredictionEngine - INFO - stop:230 - Prediction Engine stopped
+2025-09-20 13:20:47,158 - ImageDataProvider - INFO - stop:43 - Image Data Provider stopped
+2025-09-20 13:20:47,159 - MultiTimeframeAnalyzer - INFO - stop:44 - Multi-Timeframe Analyzer stopped
+2025-09-20 13:20:47,160 - AdvancedRiskManager - INFO - stop:29 - Risk Manager stopped
+2025-09-20 13:20:47,161 - PositionManager - INFO - stop:25 - Position Manager stopped
+2025-09-20 13:20:47,162 - PortfolioManager - INFO - stop:33 - Portfolio Manager stopped
+2025-09-20 13:20:47,163 - TradeExecutor - INFO - stop:27 - Trade Executor stopped
+2025-09-20 13:20:47,165 - PredictionEngine - INFO - _save_models:512 - Models saved successfully
+2025-09-20 13:20:47,166 - PredictionEngine - INFO - stop:230 - Prediction Engine stopped
